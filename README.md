@@ -32,3 +32,6 @@ For reranking:
 Miscellaneous:
 
   - get_qrels.py: Get query relevance judgements for the STaRK benchmark
+
+## Baselines
+For setup and instructions on running the STaRK-Prime and STaRK-MAG retrieval baselines, mFAR, and RRF experiments, see [baselines/README.md](baselines/README.md).
