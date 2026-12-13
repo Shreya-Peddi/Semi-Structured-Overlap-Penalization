@@ -1,0 +1,9 @@
+# Generated baseline artifacts
+/data/
+/multifield-adaptive-retrieval/
+/.tools/
+/.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
